@@ -1,0 +1,22 @@
+# Archivos basura de Windows
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Archivos de notas y datos (se gestionan en Google Drive)
+*.txt
+*.html
+*.htm
+*.md
+*.csv
+
+# Carpetas de datos locales
+Eleven/
+KindleAndroid/
+Podcasts/
+
+# Excepciones: Permitir siempre los archivos de código de GitHub
+!.gitignore
+!requirements.txt
+!kindle_highlights.py
+!.github/

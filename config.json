@@ -1,0 +1,9 @@
+{
+  "lat": -34.64,
+  "lon": -58.56,
+  "umbral_lluvia": 30,
+  "horas_clave": [7, 12, 15, 17, 20],
+  "franja_aviso_inicio": 6,
+  "franja_aviso_fin": 23,
+  "timezone": "America/Argentina/Buenos_Aires"
+}
